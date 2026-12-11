@@ -5,7 +5,6 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   basePath: "/myportfolio",
-  assetPrefix: "/myportfolio/",
 };
 
 export default nextConfig;
